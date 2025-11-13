@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data | E-Report</title>
+    <link rel="stylesheet" href="css/style-imput.css">
+    <link rel="stylesheet" href="css/style-input.css">
+</head>
+    <body>
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <img src="assets/logo-idn.png" alt="Logo" class="logo">
+        <h2 class="brand">IDN Boarding School Malang</h2>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="imput.html">Input</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="filter.html">Filter</a></li>
+        <li><a href="statistik.html">Statistik</a></li>
+        <li><a href="pengumuman.html">Pengumuman</a></li>
+        <li><a href="about.html">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+    
+    <main class="container fade-in">
+        <h2 class="title">📄 Form Input Laporan Nilai Siswa</h2>
+        <form id="laporan-form" class="form-box">
+            <div class="form-group">
+                <label for="nama">Nama Siswa:</label>
+                <input type="text" id="nama" placeholder="Masukkan nama siswa..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="kelas">Kelas:</label>
+                <input type="text" id="kelas" placeholder="Masukkan kelas..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="judul">Mata Pelajaran:</label>
+                <input type="text" id="judul" placeholder="Masukkan mata pelajaran..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="nilai">Nilai:</label>
+                <input type="number" id="nilai" placeholder="Masukkan nilai (0-100)" min="0" max="100" required>
+            </div>
+
+            <button type="submit" class="btn-primary">🗳️ Simpan Laporan</button>
+        </form>
+    </main>
+
+    <footer class="color">
+        <p>© 2025 E-Report | Rekayasa Perangkat Lunak</p>
+    </footer>
+
+    <script src="js/router.js"></script>
+    <script src="js/input.js" defer></script>
+</body>
+</html>
